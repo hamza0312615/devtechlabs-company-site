@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.devtechlabs.xyz/sitemap.xml
