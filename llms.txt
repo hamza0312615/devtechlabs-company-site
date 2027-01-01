@@ -1,0 +1,7 @@
+# DevTech Labs
+
+> Software by DevTech Labs (founder: Muhammad Hamza): AI agents, websites, Android apps and free online calculators.
+
+## Pages
+- https://www.devtechlabs.xyz/
+- https://www.devtechlabs.xyz/tools/
